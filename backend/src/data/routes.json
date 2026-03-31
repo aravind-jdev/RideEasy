@@ -1,0 +1,29 @@
+[
+  {
+    "id": "R1",
+    "source": "Anna Nagar",
+    "destination": "T Nagar",
+    "type": "fastest",
+    "time": 30,
+    "cost": 60,
+    "crowd": "High"
+  },
+  {
+    "id": "R2",
+    "source": "Anna Nagar",
+    "destination": "T Nagar",
+    "type": "cheapest",
+    "time": 45,
+    "cost": 30,
+    "crowd": "Medium"
+  },
+  {
+    "id": "R3",
+    "source": "Anna Nagar",
+    "destination": "T Nagar",
+    "type": "least_crowded",
+    "time": 40,
+    "cost": 50,
+    "crowd": "Low"
+  }
+]

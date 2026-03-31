@@ -1,0 +1,18 @@
+{
+  "R1": [
+    { "id": 1, "mode": "Walk", "duration": 5, "description": "Walk to Anna Nagar Metro" },
+    { "id": 2, "mode": "Metro", "line": "Green Line", "duration": 15, "description": "Take Green line to Central" },
+    { "id": 3, "mode": "Metro", "line": "Blue Line", "duration": 8, "description": "Change to Blue line, ride to Nandanam" },
+    { "id": 4, "mode": "Walk", "duration": 2, "description": "Walk to T Nagar destination" }
+  ],
+  "R2": [
+    { "id": 1, "mode": "Walk", "duration": 5, "description": "Walk to Anna Nagar Bus Depot" },
+    { "id": 2, "mode": "Bus", "route": "47D", "duration": 35, "description": "Take 47D direct to T Nagar" },
+    { "id": 3, "mode": "Walk", "duration": 5, "description": "Walk to T Nagar destination" }
+  ],
+  "R3": [
+    { "id": 1, "mode": "Walk", "duration": 10, "description": "Walk to Anna Nagar Suburban" },
+    { "id": 2, "mode": "Train", "line": "MRTS", "duration": 25, "description": "Train to Mambalam Station" },
+    { "id": 3, "mode": "Auto", "duration": 5, "description": "Short auto ride to destination" }
+  ]
+}

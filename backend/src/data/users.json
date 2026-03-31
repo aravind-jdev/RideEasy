@@ -1,0 +1,10 @@
+{
+  "U123": {
+    "name": "Arun Kumar",
+    "gender": "Male",
+    "age": 28,
+    "mobile": "+91 9876543210",
+    "email": "arun.kumar@example.com",
+    "pfp": "https://i.pravatar.cc/150?u=a042581f4e29026704d"
+  }
+}
