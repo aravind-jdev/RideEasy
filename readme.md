@@ -6,10 +6,10 @@
 
 RideEasy is a **unified urban mobility application** designed for Chennai that helps users:
 
-* Discover optimal travel routes
-* Compare routes based on time, cost, and crowd
-* View complete journey breakdowns
-* Generate a single **QR-based ticket** for multi-transport journeys
+- Discover optimal travel routes
+- Compare routes based on time, cost, and crowd
+- View complete journey breakdowns
+- Generate a single **QR-based ticket** for multi-transport journeys
 
 ---
 
@@ -23,24 +23,24 @@ RideEasy is a **unified urban mobility application** designed for Chennai that h
 
 ## 📱 Frontend
 
-* React Native (Expo)
-* React Navigation
-* react-native-maps (optional)
+- React Native (Expo)
+- React Navigation
+- react-native-maps (optional)
 
 ## ⚙️ Backend
 
-* Node.js
-* Express.js
+- Node.js
+- Express.js
 
 ## 📦 Data (Current)
 
-* JSON (Mock data)
+- JSON (Mock data)
 
 ## 🧠 Future Integration
 
-* Google Maps API / Mapbox
-* Database (MongoDB / PostgreSQL)
-* Real-time transport APIs
+- Google Maps API / Mapbox
+- Database (MongoDB / PostgreSQL)
+- Real-time transport APIs
 
 ---
 
@@ -48,26 +48,24 @@ RideEasy is a **unified urban mobility application** designed for Chennai that h
 
 ## 1. Smart Route Suggestions
 
-* Provides 3 route types:
-
-  * 🚀 Fastest
-  * 💸 Cheapest
-  * 😌 Least Crowded
+- Provides 3 route types:
+  - 🚀 Fastest
+  - 💸 Cheapest
+  - 😌 Least Crowded
 
 ## 2. Crowd Indicator
 
-* Displays crowd level:
-
-  * 🟢 Low
-  * 🟡 Medium
-  * 🔴 High
+- Displays crowd level:
+  - 🟢 Low
+  - 🟡 Medium
+  - 🔴 High
 
 ## 3. Multi-Transport Journey View
 
-* Shows full journey:
+- Shows full journey:
+  - Walk → Metro → Bus → Auto
 
-  * Walk → Metro → Bus → Auto
-* Timeline-based UI
+- Timeline-based UI
 
 ---
 
@@ -77,10 +75,10 @@ RideEasy is a **unified urban mobility application** designed for Chennai that h
 
 ### Features:
 
-* Unique Ticket ID (e.g., RE123456)
-* QR Code for validation
-* Time-based validity (e.g., 90 mins)
-* Covers entire journey (multi-transport)
+- Unique Ticket ID (e.g., RE123456)
+- QR Code for validation
+- Time-based validity (e.g., 90 mins)
+- Covers entire journey (multi-transport)
 
 ---
 
@@ -93,32 +91,25 @@ RideEasy is a **unified urban mobility application** designed for Chennai that h
 # 🔄 5. Full User Flow
 
 1. **Home Screen**
-
-   * User enters source & destination
+   - User enters source & destination
 
 2. **Route Results**
-
-   * Displays 3 route options
+   - Displays 3 route options
 
 3. **Journey Breakdown**
-
-   * Timeline view of steps
+   - Timeline view of steps
 
 4. **Booking Confirmation**
-
-   * Shows summary + cost
+   - Shows summary + cost
 
 5. **Ticket Generation**
-
-   * QR ticket created
+   - QR ticket created
 
 6. **Validation**
-
-   * Simulated scan
+   - Simulated scan
 
 7. **Journey Completion**
-
-   * Trip ends
+   - Trip ends
 
 ---
 
@@ -128,11 +119,11 @@ RideEasy is a **unified urban mobility application** designed for Chennai that h
 
 ### Input:
 
-* source, destination
+- source, destination
 
 ### Output:
 
-* List of route options
+- List of route options
 
 ---
 
@@ -140,7 +131,7 @@ RideEasy is a **unified urban mobility application** designed for Chennai that h
 
 ### Output:
 
-* Step-by-step journey breakdown
+- Step-by-step journey breakdown
 
 ---
 
@@ -148,9 +139,9 @@ RideEasy is a **unified urban mobility application** designed for Chennai that h
 
 ### Output:
 
-* Ticket ID
-* QR data
-* Validity
+- Ticket ID
+- QR data
+- Validity
 
 ---
 
@@ -158,7 +149,7 @@ RideEasy is a **unified urban mobility application** designed for Chennai that h
 
 ### Output:
 
-* Ticket status (VALID / INVALID)
+- Ticket status (VALID / INVALID)
 
 ---
 
@@ -175,13 +166,13 @@ Home → `/routes` → Route Selection
 
 ## 📦 Data Source:
 
-* Static JSON files
+- Static JSON files
 
 ## 💡 How it works:
 
-* Routes are predefined
-* Crowd is time-based or fixed
-* No real APIs involved
+- Routes are predefined
+- Crowd is time-based or fixed
+- No real APIs involved
 
 ---
 
@@ -232,18 +223,18 @@ API → External APIs + Database
 
 ### ❌ Not Required:
 
-* Building algorithms like Dijkstra or A*
+- Building algorithms like Dijkstra or A\*
 
 ### ✅ Use:
 
-* Google Maps Directions API
+- Google Maps Directions API
 
 ---
 
 ## ⚙️ Your Role:
 
-* Take API results
-* Apply ranking logic
+- Take API results
+- Apply ranking logic
 
 ---
 
@@ -257,9 +248,9 @@ score = time + (crowdWeight × crowdLevel) + costWeight × cost
 
 ## 📊 Classification:
 
-* Fastest → lowest time
-* Cheapest → lowest cost
-* Least crowded → lowest crowd score
+- Fastest → lowest time
+- Cheapest → lowest cost
+- Least crowded → lowest crowd score
 
 ---
 
@@ -285,18 +276,18 @@ const routes = USE_MOCK ? getMockRoutes() : getRealRoutes();
 
 ## 🎯 Benefit:
 
-* No need to rebuild APIs
-* Easy transition to real-world system
+- No need to rebuild APIs
+- Easy transition to real-world system
 
 ---
 
 # 🎯 11. Key Design Decisions
 
-* Unified ticket instead of separate tickets
-* QR-based validation
-* Time-based ticket validity
-* Multi-modal journey support
-* Data-source independent API design
+- Unified ticket instead of separate tickets
+- QR-based validation
+- Time-based ticket validity
+- Multi-modal journey support
+- Data-source independent API design
 
 ---
 
@@ -311,7 +302,6 @@ RideEasy is designed as a **scalable transport intelligence system** that starts
 > “A smart mobility platform that simplifies urban commuting through intelligent route selection and unified ticketing.”
 
 ---
-
 
 ---
 
@@ -350,12 +340,11 @@ We keep it tight. 4 endpoints. That’s it.
 
 ### ⚙️ Backend Logic:
 
-* Fetch mock routes
-* Apply scoring:
-
-  * time
-  * cost
-  * crowd
+- Fetch mock routes
+- Apply scoring:
+  - time
+  - cost
+  - crowd
 
 ### 📤 Response:
 
@@ -431,9 +420,9 @@ GET /journey/R1
 
 ### ⚙️ Backend Logic:
 
-* Generate ticket ID
-* Add expiry time (e.g. +90 mins)
-* Attach journey steps
+- Generate ticket ID
+- Add expiry time (e.g. +90 mins)
+- Attach journey steps
 
 ### 📤 Response:
 
@@ -586,8 +575,8 @@ const getRoutes = async () => {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       source: "Anna Nagar",
-      destination: "T Nagar"
-    })
+      destination: "T Nagar",
+    }),
   });
 
   const data = await res.json();
@@ -596,3 +585,31 @@ const getRoutes = async () => {
 ```
 
 ---
+
+# To run the RideEasy application, follow these two steps:
+
+### 1. Start the Backend
+
+Navigate to the backend directory and start the server:
+
+```bash
+cd backend
+node server.js
+```
+
+(The server will run on http://localhost:5000)
+
+### 2. Start the Frontend
+
+In a new terminal, navigate to the frontend directory and start the Expo dev server:
+
+```bash
+cd frontend
+npx expo start
+```
+
+Once the Expo server is running, you can:
+
+Scan the QR code with the Expo Go app (Android/iOS) to see it on your phone.
+Press a for Android emulator or i for iOS simulator.
+Press w to run it in the web browser.
